@@ -1,5 +1,3 @@
-# Practical Guides
-
 ## Open a Nexus 01 gift
 
 On Linux, use Python 3.11 or newer. Extract the ZIP, open a terminal in the
